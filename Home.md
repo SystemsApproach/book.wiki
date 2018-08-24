@@ -25,5 +25,8 @@ This initial version is tagged `v5.0`.
 Started a `refresh` branch for a low-hanging-fruit pass. The goal is
 to fix egregiously out-of-date material without spending too much
 time adding new content. Minor refactoring/renaming when appropriate.
-May include minimal/placeholder subsections to be expanded later.
+Includes minimal/placeholder subsections to be expanded later:
+
+* Chapter 2: Add *Access Network* section covering PON and Cellular
+* ...
 
