@@ -28,6 +28,11 @@ time adding new content. Minor refactoring/renaming when appropriate.
 Includes minimal/placeholder subsections to be expanded later. Issues
 to be revisited:
 
-* Chapter 2: Add *Access Network* section covering PON and Cellular
-* Chapter 2: Possibly cut BISYNC and 2-d parity
+* Chapter 1: Merged into `master`on 8/27
+* Chapter 2:
+   * Added *Access Network* section covering PON and Cellular
+   * Consider cutting BISYNC and 2-d parity
+   * Merged into `master`on 8/24
+* Chapter 3:
+   * Implementation needs significant work
 
