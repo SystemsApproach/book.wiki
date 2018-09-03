@@ -34,5 +34,5 @@ to be revisited:
    * Consider cutting BISYNC and 2-d parity
    * Merged into `master`on 8/24
 * Chapter 3:
-   * Implementation needs significant work
+   * Implementation section needs significant work
 
