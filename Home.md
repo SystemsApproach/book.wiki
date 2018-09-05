@@ -35,4 +35,9 @@ to be revisited:
    * Merged into `master`on 8/24
 * Chapter 3:
    * Implementation section needs significant work
+   * Need to talk about WDM and packet/optical
+   * Merged into `master` on 9/5
+* Chapter 4:
+   * In progress (`refresh` branch is active)
+   * Need to talk about cloud's impact on Internet structure (hidden backbones)
 
