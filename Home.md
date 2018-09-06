@@ -40,4 +40,5 @@ to be revisited:
 * Chapter 4:
    * In progress (`refresh` branch is active)
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
+   * Need to connect the dots for MPLS and WDM
 
