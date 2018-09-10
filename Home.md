@@ -38,7 +38,8 @@ to be revisited:
    * Need to talk about WDM and packet/optical
    * Merged into `master` on 9/5
 * Chapter 4:
-   * In progress (`refresh` branch is active)
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
    * Need to connect the dots for MPLS and WDM
+   * Need to discuss application-level approaches to dealing with mobility
+   * Merged into `master` on 9/10
 
