@@ -43,5 +43,5 @@ to be revisited:
    * Need to discuss application-level approaches to dealing with mobility
    * Merged into `master` on 9/10
 * Chapter 5
-   * Started `refresh` branch on 9/10
+   * In progress (`refresh` branch is active)
 
