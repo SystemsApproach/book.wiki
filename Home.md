@@ -30,11 +30,11 @@ to be revisited:
 
 * Chapter 1: Merged into `master`on 8/27
 * Chapter 2:
-   * Added *Access Network* section covering PON and Cellular
+   * Need to expand *Access Network* section (PON, 5G)
    * Consider cutting BISYNC and 2-d parity
    * Merged into `master`on 8/24
 * Chapter 3:
-   * Implementation section needs significant work
+   * Implementation section needs significant work (programmable forwarding pipeline)
    * Need to talk about WDM and packet/optical
    * Merged into `master` on 9/5
 * Chapter 4:
@@ -45,4 +45,5 @@ to be revisited:
 * Chapter 5
    * In progress (`refresh` branch is active)
    * Need to add gRPC as an example RPC. Others?
+   * Need to set the record straight on HTTP-based streaming (vs RTP).
 
