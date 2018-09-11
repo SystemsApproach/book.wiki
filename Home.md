@@ -44,4 +44,5 @@ to be revisited:
    * Merged into `master` on 9/10
 * Chapter 5
    * In progress (`refresh` branch is active)
+   * Need to add gRPC as an example RPC. Others?
 
