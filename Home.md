@@ -43,7 +43,7 @@ to be revisited:
    * Need to discuss application-level approaches to dealing with mobility
    * Merged into `master` on 9/10
 * Chapter 5
-   * In progress (`refresh` branch is active)
    * Need to add gRPC as an example RPC. Others?
    * Need to set the record straight on HTTP-based streaming (vs RTP).
+   * Merged into `master` on 9/14
 
