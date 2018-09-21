@@ -46,4 +46,9 @@ to be revisited:
    * Need to add gRPC as an example RPC. Others?
    * Need to set the record straight on HTTP-based streaming (vs RTP).
    * Merged into `master` on 9/14
+* Chapter 6
+   * Need to add DCTCP and BBR descriptions
+   * Merged into `master` on 9/21
+* Chapter 7
+   * Created `refresh` branch on 9/21
 
