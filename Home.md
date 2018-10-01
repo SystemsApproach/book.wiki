@@ -50,5 +50,8 @@ to be revisited:
    * Need to add DCTCP and BBR descriptions
    * Merged into `master` on 9/21
 * Chapter 7
-   * Created `refresh` branch on 9/21
+   * Need to add more detail on adaptive streaming
+   * Merged into `master` on 9/29
+* Chapter 8
+   * Created `refresh` branch on 9/29
 
