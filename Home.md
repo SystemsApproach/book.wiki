@@ -58,5 +58,6 @@ to be revisited:
 * Chapter 9
    * Created `refresh` branch on 10/3
    * Need to say something about HTTP/2
+   * Need to update the REST v SOAP debate
 
 
