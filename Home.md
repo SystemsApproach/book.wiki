@@ -57,5 +57,6 @@ to be revisited:
    * Merged into `master` on 10/3
 * Chapter 9
    * Created `refresh` branch on 10/3
+   * Need to say something about HTTP/2
 
 
