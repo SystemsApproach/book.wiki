@@ -53,7 +53,7 @@ to be revisited:
    * Need to add more detail on adaptive streaming
    * Merged into `master` on 9/29
 * Chapter 8
-   * Need define *threats* and *trust* (maybe an intro "Issues" section)
+   * Need talk about *threats* and *trust* (maybe an intro "Issues" section)
    * Merged into `master` on 10/3
 * Chapter 9
    * Created `refresh` branch on 10/3
