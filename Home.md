@@ -34,7 +34,7 @@ to be revisited:
    * Consider cutting BISYNC and 2-d parity
    * Merged into `master`on 8/24
 * Chapter 3:
-   * Implementation section needs significant work (programmable forwarding pipeline)
+   * Need a major rewrite of the Implementation section (programmable forwarding pipeline)
    * Need to talk about WDM and packet/optical
    * Merged into `master` on 9/5
 * Chapter 4:
@@ -53,5 +53,9 @@ to be revisited:
    * Need to add more detail on adaptive streaming
    * Merged into `master` on 9/29
 * Chapter 8
-   * Created `refresh` branch on 9/29
+   * Need define *threats* and *trust* (maybe an intro "Issues" section)
+   * Merged into `master` on 10/3
+* Chapter 9
+   * Created `refresh` branch on 10/3
+
 
