@@ -59,5 +59,9 @@ to be revisited:
    * Created `refresh` branch on 10/3
    * Need to say something about HTTP/2
    * Need to update the REST v SOAP debate
+   * Need to say something about SDN and the "control/config" half of the management problem
+   * Consider describing some other management system (e.g., OpenConfig?)
+   * Consider adding TOR to Overlay section
+
 
 
