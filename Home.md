@@ -56,12 +56,12 @@ to be revisited:
    * Need talk about *threats* and *trust* (maybe an intro "Issues" section)
    * Merged into `master` on 10/3
 * Chapter 9
-   * Created `refresh` branch on 10/3
    * Need to say something about HTTP/2
    * Need to update the REST v SOAP debate
    * Need to say something about SDN and the "control/config" half of the management problem
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
+   * Merged into `master` on 10/4
 
 
 
