@@ -1,7 +1,7 @@
 # Roadmap
 
 After a `refresh` pass to fix the most egregiously out-of-date material 
-(resulting in `5.1` release on October 5, 2018), the following is a TODO 
+(resulting in `v5.1` release on October 5, 2018), the following is a TODO 
 list of new material to be added:
 
 * Chapter 1:
