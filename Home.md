@@ -8,10 +8,10 @@ list of new material to be added:
    * Identify recurring themes and tie together: Virtualization/Tunnels, Video/Multimedia
    * Need to expand discussion on ops/mgmt and tie to Software-Defined efforts
 * Chapter 2:
-   * Need to expand *Access Network* section (PON, 5G) **[Draft: `update` branch.]**
-   * Consider cutting BISYNC and 2-d parity . **[Done: `master` branch.]**
+   * Need to expand *Access Network* section (PON, 5G) **[Done: Tagged `v5.2`.]**
+   * Consider cutting BISYNC and 2-d parity . **[Done: Tagged `v5.2`.]**
 * Chapter 3:
-   * Need a major rewrite of the Implementation section **[Draft: `update` branch.]**
+   * Need a major rewrite of the *Implementation* section **[Done: Tagged `v5.2`.]**
    * Need to talk about WDM and packet/optical
 * Chapter 4:
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
