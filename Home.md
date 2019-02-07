@@ -19,18 +19,18 @@ list of new material to be added:
    * Need to connect the dots for MPLS and WDM
    * Need to discuss application-level approaches to dealing with mobility
 * Chapter 5
-   * Need to add gRPC as an example RPC. **[Draft: Branch `update`]**
+   * Need to add gRPC as an example RPC. **[Draft: Branch `update`, File `rpc.md`]**
    * Need to set the record straight on HTTP-based streaming (vs RTP).
 * Chapter 6
    * Need to add DCTCP and BBR descriptions
 * Chapter 7
-   * Need to add description of Protocol Buffers **[Draft: Branch `update`]**
+   * Need to add description of Protocol Buffers **[Draft: Branch `update`, File `presentation.md`]**
    * Need to add more detail on adaptive streaming
 * Chapter 8
    * Need to talk about *threats* and *trust* (maybe an intro "Issues" section)
 * Chapter 9
    * Need to add description of HTTP/2. **[Draft: Branch `update`]**
-   * Need to relate REST to RPC and Cloud Services.  **[Draft: Branch `update`]**
+   * Need to relate REST to RPC and Cloud Services.  **[Draft: Branch `update`, File `traditional.md`]**
    * Need to say something about SDN and the "control/config" half of the management problem
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
