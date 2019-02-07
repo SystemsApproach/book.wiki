@@ -30,7 +30,7 @@ list of new material to be added:
    * Need to talk about *threats* and *trust* (maybe an intro "Issues" section)
 * Chapter 9
    * Need to add description of HTTP/2. **[Draft: Branch `update`]**
-   * Need to relate REST to RPC and Cloud Services.  **[Draft: Branch `update`, File `traditional.md`]**
+   * Need to relate REST to gRPC and Cloud Services.  **[Draft: Branch `update`, File `traditional.md`]**
    * Need to say something about SDN and the "control/config" half of the management problem
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
