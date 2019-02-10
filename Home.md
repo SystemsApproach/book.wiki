@@ -19,23 +19,23 @@ list of new material to be added:
    * Need to connect the dots for MPLS and WDM
    * Need to discuss application-level approaches to dealing with mobility
 * Chapter 5
-   * Need to add gRPC as an example RPC. **[Draft: Branch `update`, File [rpc.md](https://github.com/SystemsApproach/e2e/blob/update/rpc.md)]**
+   * Need to add gRPC as an example RPC. **[Draft: Merged into `master`, File [rpc.md](https://github.com/SystemsApproach/e2e/blob/master/rpc.md)]**
    * Need to set the record straight on HTTP-based streaming (vs RTP).
 * Chapter 6
    * Need to add DCTCP and BBR descriptions
 * Chapter 7
-   * Need to add description of Protocol Buffers **[Draft: Branch `update`, File [presentation.md](https://github.com/SystemsApproach/data/blob/update/presentation.md)]**
+   * Need to add description of Protocol Buffers **[Draft: Merged into `master`, File [presentation.md](https://github.com/SystemsApproach/data/blob/master/presentation.md)]**
    * Need to add more detail on adaptive streaming
 * Chapter 8
    * Need to talk about *threats* and *trust* (maybe an intro "Issues" section)
 * Chapter 9
-   * Need to add description of HTTP/2. **[Draft: Branch `update`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/update/traditional.md)]**
-   * Need to relate REST to gRPC and Cloud Services.  **[Draft: Branch `update`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/update/traditional.md)]**
+   * Need to add description of HTTP/2. **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
+   * Need to relate REST to gRPC and Cloud Services.  **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
    * Need to say something about SDN and the "control/config" half of the management problem
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
 
-If you are looking for a way to contribute, reviewing any of the new material in the `update` branch would be most helpful (not that the tagged v5.1 and v5.2 wouldn't also benefit from additional pairs of eyes).
+If you are looking for a way to contribute, reviewing any of the new material in the `update` or `master` branch would be most helpful (not that the tagged v5.1 and v5.2 wouldn't also benefit from additional pairs of eyes).
 
 
 
