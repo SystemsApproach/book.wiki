@@ -22,8 +22,9 @@ list of new material to be added:
    * Need to add gRPC as an example RPC. **[Draft: Merged into `master`, File [rpc.md](https://github.com/SystemsApproach/e2e/blob/master/rpc.md)]**
    * Need to set the record straight on HTTP-based streaming (vs RTP).
 * Chapter 6
-   * Need to add CUBIC, DCTCP and BBR descriptions
-   * Need to be more explicit about AQM
+   * Need to say more about CUBIC **[Draft: Merged into `master`, File [tcpcc.md](https://github.com/SystemsApproach/congestion/blob/master/avoidance.md)]**
+   * Need to add DCTCP and BBR descriptions **[Draft: Merged into `master`, File [avoidance.md](https://github.com/SystemsApproach/congestion/blob/master/avoidance.md)]**
+   * Need to be more explicit about AQM **[Draft: Merged into `master`, File [avoidance.md](https://github.com/SystemsApproach/congestion/blob/master/avoidance.md)]**
 * Chapter 7
    * Need to add description of Protocol Buffers **[Draft: Merged into `master`, File [presentation.md](https://github.com/SystemsApproach/data/blob/master/presentation.md)]**
    * Need to add more detail on adaptive streaming
