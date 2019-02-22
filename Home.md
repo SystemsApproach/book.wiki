@@ -1,8 +1,8 @@
 # Roadmap
 
-After a `refresh` pass to fix the most egregiously out-of-date material 
-(resulting in `v5.1` release on October 5, 2018), the following is a TODO 
-list of new material to be added:
+After a `refresh` pass to fix the most egregiously out-of-date material (resulting in `v5.1` release on October 5, 2018), the following is a TODO list of new material to be added.
+
+If you are looking for a way to contribute, reviewing any of the new material in the `update` or `master` branch would be most helpful (not that the tagged v5.1 and v5.2 wouldn't also benefit from additional pairs of eyes).
 
 * Chapter 1:
    * Identify recurring themes and tie together: Virtualization/Tunnels, Video/Multimedia
@@ -37,7 +37,6 @@ list of new material to be added:
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
 
-If you are looking for a way to contribute, reviewing any of the new material in the `update` or `master` branch would be most helpful (not that the tagged v5.1 and v5.2 wouldn't also benefit from additional pairs of eyes).
 
 
 
