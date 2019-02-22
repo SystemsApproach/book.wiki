@@ -15,7 +15,7 @@ list of new material to be added:
    * Need to talk about WDM and packet/optical
 * Chapter 4:
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
-   * Need to discuss how BGP is used in practice to effect various policies
+   * Consider discussing how BGP is used in practice to effect various policies
    * Need to connect the dots for MPLS and WDM
    * Need to discuss application-level approaches to dealing with mobility
 * Chapter 5
@@ -33,7 +33,7 @@ list of new material to be added:
 * Chapter 9
    * Need to add description of HTTP/2. **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
    * Need to relate REST to gRPC and Cloud Services.  **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
-   * Need to say something about SDN and the "control/config" half of the management problem
+   * Consider adding something on SDN and the "control/config" half of the management problem
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
 
