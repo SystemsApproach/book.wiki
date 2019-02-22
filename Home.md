@@ -23,6 +23,7 @@ list of new material to be added:
    * Need to set the record straight on HTTP-based streaming (vs RTP).
 * Chapter 6
    * Need to add CUBIC, DCTCP and BBR descriptions
+   * Need to be more explicit about AQM
 * Chapter 7
    * Need to add description of Protocol Buffers **[Draft: Merged into `master`, File [presentation.md](https://github.com/SystemsApproach/data/blob/master/presentation.md)]**
    * Need to add more detail on adaptive streaming
