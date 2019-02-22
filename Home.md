@@ -22,7 +22,7 @@ list of new material to be added:
    * Need to add gRPC as an example RPC. **[Draft: Merged into `master`, File [rpc.md](https://github.com/SystemsApproach/e2e/blob/master/rpc.md)]**
    * Need to set the record straight on HTTP-based streaming (vs RTP).
 * Chapter 6
-   * Need to add DCTCP and BBR descriptions
+   * Need to add CUBIC, DCTCP and BBR descriptions
 * Chapter 7
    * Need to add description of Protocol Buffers **[Draft: Merged into `master`, File [presentation.md](https://github.com/SystemsApproach/data/blob/master/presentation.md)]**
    * Need to add more detail on adaptive streaming
