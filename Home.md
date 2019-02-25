@@ -1,8 +1,8 @@
 # Roadmap
 
-After a `refresh` pass to fix the most egregiously out-of-date material (resulting in `v5.1` release on October 5, 2018), the following is a TODO list of new material to be added.
+The following is a TODO list of new material that needs to be added. Contributions welcome.
 
-If you are looking for a way to contribute, reviewing any of the new material in the `update` or `master` branch would be most helpful (not that the tagged v5.1 and v5.2 wouldn't also benefit from additional pairs of eyes).
+Another way to contribute is to review any of the new material in the `update` or `master` branch, as called out below. Additional pairs of eyes on the tagged versions would also be helpful (see [Status](https://github.com/SystemsApproach/book/blob/master/status.md) for specifics).
 
 * Chapter 1:
    * Identify recurring themes and tie together: Virtualization/Tunnels, Video/Multimedia
