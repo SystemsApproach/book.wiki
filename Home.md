@@ -15,9 +15,9 @@ Another way to contribute is to review any of the new material in the `update` o
    * Need to talk about WDM and packet/optical
 * Chapter 4:
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
-   * Consider discussing how BGP is used in practice to effect various policies
    * Need to connect the dots for MPLS and WDM
-   * Need to discuss application-level approaches to dealing with mobility
+   * Consider discussing how BGP is used in practice to effect various policies
+   * Consider saying more about application-level approaches to mobility
 * Chapter 5
    * Need to add gRPC as an example RPC. **[Draft: Merged into `master`, File [rpc.md](https://github.com/SystemsApproach/e2e/blob/master/rpc.md)]**
 * Chapter 6
