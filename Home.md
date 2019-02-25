@@ -5,8 +5,8 @@ The following is a TODO list of new material that needs to be added. Contributio
 Another way to contribute is to review any of the new material in the `update` or `master` branch, as called out below. Additional pairs of eyes on the tagged versions would also be helpful (see [Status](https://github.com/SystemsApproach/book/blob/master/status.md) for specifics).
 
 * Chapter 1:
-   * Identify recurring themes and tie together: Virtualization/Tunnels, Video/Multimedia
-   * Need to expand discussion on ops/mgmt and tie to Software-Defined efforts
+   * Need to all out recurring themes (and tie together): Cloud, Virtualization, Multimedia
+   * Need to introduce SDN
 * Chapter 2:
    * Need to expand *Access Network* section (PON, 5G) **[Done: Tagged `v5.2`.]**
    * Consider cutting BISYNC and 2-d parity . **[Done: Tagged `v5.2`.]**
@@ -32,7 +32,7 @@ Another way to contribute is to review any of the new material in the `update` o
 * Chapter 9
    * Need to add description of HTTP/2. **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
    * Need to relate REST to gRPC and Cloud Services.  **[Draft: Merged into `master`, File [traditional.md](https://github.com/SystemsApproach/applications/blob/master/traditional.md)]**
-   * Consider adding more information about HTTP adaptive streaming (either here or Ch7)
+   * Consider adding more detail about HTTP adaptive streaming (either here or Ch7)
    * Consider describing some other management system (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
 
