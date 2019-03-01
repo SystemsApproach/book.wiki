@@ -28,7 +28,7 @@ Another way to contribute is to review any of the new material in the `update` o
    * Need to add description of Protocol Buffers **[Done: Tagged `v5.3`.]**
    * Consider adding more detail about HTTP adaptive streaming (either here or Ch9)
 * Chapter 8
-   * Need to talk about *threats* and *trust* (maybe an intro "Issues" section)
+   * Need to talk about *threats* and *trust* **[Draft: `update` branch, [trust.md](https://github.com/SystemsApproach/security/blob/update/trust.md)]
 * Chapter 9
    * Need to add description of HTTP/2. **[Done: Tagged `v5.3`.]**
    * Need to relate REST to gRPC and Cloud Services.  **[Done: Tagged `v5.3`.]**
