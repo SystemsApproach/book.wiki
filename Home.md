@@ -26,7 +26,7 @@ Another way to contribute is to review any of the new material in the `update` o
    * Need to be more explicit about AQM **[Done: Tagged `v5.3`.]**
 * Chapter 7
    * Need to add description of Protocol Buffers **[Done: Tagged `v5.3`.]**
-   * Need to add description of HTTP adaptive streaming **[Draft: `master` branch, [multimedia.md](https://github.com/SystemsApproach/data/blob/master/multimedia.md)]
+   * Need to add description of HTTP adaptive streaming **[Draft: `master` branch, [multimedia.md](https://github.com/SystemsApproach/data/blob/master/multimedia.md)]**
 * Chapter 8
    * Need to talk about *threats* and *trust* **[Draft: `update` branch, [trust.md](https://github.com/SystemsApproach/security/blob/update/trust.md)]**
    * Consider adding description of decentralized identity management.
