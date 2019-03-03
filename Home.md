@@ -33,7 +33,7 @@ Another way to contribute is to review any of the new material in the `update` o
 * Chapter 9
    * Need to add description of HTTP/2. **[Done: Tagged `v5.3`.]**
    * Need to relate REST to gRPC and Cloud Services.  **[Done: Tagged `v5.3`.]**
-   * Consider describing some other management system (e.g., OpenConfig?)
+   * Need to describe more recent management systems (e.g., OpenConfig?)
    * Consider adding TOR to Overlay section
 
 
