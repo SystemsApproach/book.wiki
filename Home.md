@@ -15,6 +15,7 @@ Another way to contribute is to review any of the new material in the `update` o
 * Chapter 3:
    * Need a major rewrite of the *Implementation* section **[Done: Tagged `v5.2`.]**
    * Need to talk about WDM and packet/optical
+   * Need to introduce VXLAN
 * Chapter 4:
    * Need to talk about cloud's impact on Internet structure (hidden backbones)
    * Need to connect the dots for MPLS and WDM
