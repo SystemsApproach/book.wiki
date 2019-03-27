@@ -7,17 +7,16 @@ The following is a TODO list of new material that needs to be added. Contributio
 Another way to contribute is to review any of the new material in the `update` or `master` branch, as called out below. Additional pairs of eyes on the tagged versions would also be helpful (see [Status](https://github.com/SystemsApproach/book/blob/master/status.md) for specifics).
 
 * Chapter 1:
-   * Need to identify recurring themes (and tie together): Cloud, Virtualization, Multimedia
-   * Need to introduce SDN
+   * Need to identify and link recurring cloudification theme: **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/foundation/blob/master/trend.md)]**
+   * Need to identify and link recurring multimedia theme
 * Chapter 2:
    * Need to expand *Access Network* section (PON, 5G) **[Done: Tagged `v5.2`.]**
-   * Consider cutting BISYNC and 2-d parity . **[Done: Tagged `v5.2`.]**
+   * Need to cut BISYNC and 2-d parity **[Done: Tagged `v5.2`.]**
 * Chapter 3:
    * Need a major rewrite of the *Implementation* section **[Done: Tagged `v5.2`.]**
-   * Need to talk about WDM and packet/optical
-   * Need to introduce VXLAN
+   * Need to introduce VXLAN **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/internetworking/blob/master/trend.md)]**
 * Chapter 4:
-   * Need to talk about cloud's impact on Internet structure (hidden backbones)
+   * Need to talk about Cloud's impact on Internet structure **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/scaling/blob/master/trend.md)]**
    * Need to connect the dots for MPLS and WDM
    * Consider discussing how BGP is used in practice to effect various policies
    * Consider saying more about application-level approaches to mobility
@@ -32,7 +31,7 @@ Another way to contribute is to review any of the new material in the `update` o
    * Need to add description of HTTP adaptive streaming **[Draft: `master` branch, [multimedia.md](https://github.com/SystemsApproach/data/blob/master/multimedia.md)]**
 * Chapter 8
    * Need to talk about *threats* and *trust* **[Draft: `master` branch, [trust.md](https://github.com/SystemsApproach/security/blob/master/trust.md)]**
-   * Consider adding description of decentralized identity management.
+   * Need to add description of decentralized identity management **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/security/blob/master/trend.md)]**
 * Chapter 9
    * Need to add description of HTTP/2. **[Done: Tagged `v5.3`.]**
    * Need to relate REST to gRPC and Cloud Services.  **[Done: Tagged `v5.3`.]**
