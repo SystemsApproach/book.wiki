@@ -8,7 +8,7 @@ Another way to contribute is to review any of the new material in the `update` o
 
 * Chapter 1:
    * Need to identify and link recurring cloudification theme: **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/foundation/blob/master/trend.md)]**
-   * Need to identify and link recurring multimedia theme
+   * Consider identifying and linking recurring multimedia theme
 * Chapter 2:
    * Need to expand *Access Network* section (PON, 5G) **[Done: Tagged `v5.2`.]**
    * Need to cut BISYNC and 2-d parity **[Done: Tagged `v5.2`.]**
