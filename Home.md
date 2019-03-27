@@ -15,9 +15,9 @@ Another way to contribute is to review any of the new material in the `update` o
 * Chapter 3:
    * Need a major rewrite of the *Implementation* section **[Done: Tagged `v5.2`.]**
    * Need to introduce VXLAN **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/internetworking/blob/master/trend.md)]**
-   * Need to connect the dots for MPLS and DWDM
 * Chapter 4:
    * Need to talk about Cloud's impact on Internet structure **[Draft: `master` branch, [trend.md](https://github.com/SystemsApproach/scaling/blob/master/trend.md)]**
+   * Need to connect the dots for MPLS and DWDM
    * Consider discussing how BGP is used in practice to effect various policies
    * Consider saying more about application-level approaches to mobility
 * Chapter 5
