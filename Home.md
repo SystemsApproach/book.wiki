@@ -21,7 +21,7 @@ Another way to contribute is to review any of the new material in the `update` o
    * Consider discussing how BGP is used in practice to effect various policies
    * Consider saying more about application-level approaches to mobility
 * Chapter 5
-   * Need to add gRPC as an example RPC. ****[Done: Tagged `v5.3`.]**
+   * Need to add gRPC as an example RPC. **[Done: Tagged `v5.3`.]**
 * Chapter 6
    * Need to say more about CUBIC **[Done: Tagged `v5.3`.]**
    * Need to add DCTCP and BBR descriptions **[Done: Tagged `v5.3`.]**
