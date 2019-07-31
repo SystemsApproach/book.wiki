@@ -22,3 +22,4 @@ And the following individuals (github users) for their various contributions:
 * Desmond (kingdido999)
 * Guo (ZJUGuoShuai)
 * Hellman (eshellman)
+* Xtao (vertextao)
