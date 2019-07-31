@@ -1,5 +1,6 @@
 [Acknowledgements.](https://github.com/SystemsApproach/book/wiki/Acknowledgements)
-[Roadmap for v6.0.](https://github.com/SystemsApproach/book/wiki/README-6.0)
+
+[Roadmap for v6.0.](https://github.com/SystemsApproach/book/wiki/Roadmap-for-v6.0)
 
 # Roadmap
 
